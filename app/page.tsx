@@ -15,6 +15,7 @@ const stageIndex: Record<OrderStage, number> = {
 
 export default function Home() {
   const [stage, setStage] = useState<OrderStage>('processing');
+  const [activeNav, setActiveNav] = useState<'overview' | 'items' | 'documents'>('overview');
   const [payment, setPayment] = useState<PaymentStatus>('unpaid');
   const [filter, setFilter] = useState<FilterMode>('all');
   const [search, setSearch] = useState('');
@@ -65,14 +66,14 @@ export default function Home() {
   return (
     <main className="app-shell">
       <aside className="sidebar">
-        <a className="brand" href="#overview" aria-label="AverDoc — к обзору заявки">
+        <a className="brand" href="#overview" onClick={() => setActiveNav("overview")} aria-label="AverDoc — к обзору заявки">
           <div className="brand-mark">a<span>.</span></div><span>Aver<span>Doc</span></span>
         </a>
         <div className="workspace-label">КАБИНЕТ ПОКУПАТЕЛЯ</div>
         <nav className="nav-list" aria-label="Основная навигация">
-          <a className="nav-item active" href="#overview"><LayoutDashboard size={18}/><span>Обзор заявки</span></a>
-          <a className="nav-item" href="#items"><Package size={18}/><span>Товарные позиции</span><span className="nav-count">{order.items.length}</span></a>
-          <a className="nav-item" href="#documents"><FileText size={18}/><span>Документы</span></a>
+          <a className={`nav-item ${activeNav === "overview" ? "active" : ""}`} href="#overview" onClick={() => setActiveNav("overview")} aria-current={activeNav === "overview" ? "page" : undefined}><LayoutDashboard size={18}/><span>Обзор заявки</span></a>
+          <a className={`nav-item ${activeNav === "items" ? "active" : ""}`} href="#items" onClick={() => setActiveNav("items")} aria-current={activeNav === "items" ? "page" : undefined}><Package size={18}/><span>Товарные позиции</span><span className="nav-count">{order.items.length}</span></a>
+          <a className={`nav-item ${activeNav === "documents" ? "active" : ""}`} href="#documents" onClick={() => setActiveNav("documents")} aria-current={activeNav === "documents" ? "page" : undefined}><FileText size={18}/><span>Документы</span></a>
         </nav>
         <div className="sidebar-bottom">
           <div className="help-card">
