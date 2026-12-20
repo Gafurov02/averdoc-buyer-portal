@@ -27,7 +27,7 @@ export default function Home() {
   const pendingCount = order.items.length - matchedCount;
   const matchProgress = Math.round((matchedCount / order.items.length) * 100);
   const paid = payment === 'paid';
-  const paymentCanChange = stage === 'awaiting_payment';
+  const paymentCanChange = stage === 'awaiting_payment' || stage === 'paid';
   const currentStage = stages[stageIndex[stage]];
 
   const items = useMemo(() => order.items.filter(item => {
