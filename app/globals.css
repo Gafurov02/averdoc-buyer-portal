@@ -205,3 +205,148 @@ td {
     transition-duration: .01ms !important;
   }
 }
+
+
+/* Final readability and navigation polish */
+.brand {
+  color: var(--ink);
+  text-decoration: none;
+}
+.brand:hover,
+.brand:focus,
+.brand:active {
+  text-decoration: none;
+}
+.nav-item {
+  font-size: 13px;
+}
+.workspace-label {
+  font-size: 10px;
+}
+.help-card b {
+  font-size: 13px;
+}
+.help-card p,
+.help-card a {
+  font-size: 11px;
+}
+.profile-info b {
+  font-size: 11px;
+}
+.profile-info span {
+  font-size: 10px;
+}
+.breadcrumb {
+  font-size: 12px;
+}
+.secure {
+  font-size: 11px;
+}
+.page-heading p {
+  font-size: 13px;
+}
+.heading-meta {
+  font-size: 11px;
+}
+.hero-kicker,
+.panel-label {
+  font-size: 10px;
+}
+.hero-main > p {
+  font-size: 12px;
+}
+.progress-meta {
+  font-size: 10px;
+}
+.side-stat > span,
+.side-stat > small {
+  font-size: 10px;
+}
+.status-pill {
+  font-size: 10px;
+}
+.section-head p,
+.panel > p {
+  font-size: 11px;
+}
+.text-button {
+  font-size: 11px;
+}
+.timeline-step b {
+  font-size: 11px;
+}
+.timeline-step span {
+  font-size: 10px;
+}
+.demo-panel b {
+  font-size: 11px;
+}
+.demo-panel span,
+.demo-controls select,
+.demo-controls button {
+  font-size: 10px;
+}
+.total-note {
+  font-size: 10px;
+}
+.total-warning {
+  font-size: 10px;
+}
+.total-footer {
+  font-size: 9px;
+}
+.search-box input,
+.filter-box select {
+  font-size: 11px;
+}
+th {
+  font-size: 9px;
+}
+td {
+  font-size: 11px;
+}
+.item-title {
+  font-size: 12px;
+}
+.item-sub {
+  font-size: 10px;
+}
+.supplier-title {
+  font-size: 11px;
+}
+.eta,
+.awaiting-match {
+  font-size: 10px;
+}
+.table-footer {
+  font-size: 9px;
+}
+.company-name {
+  font-size: 12px;
+}
+.requisite-line,
+.details-link {
+  font-size: 10px;
+}
+.footer {
+  font-size: 9px;
+}
+.notification-popover b {
+  font-size: 13px;
+}
+.notification-popover p {
+  font-size: 12px;
+}
+.notification-popover span {
+  font-size: 11px;
+}
+@media (max-width: 760px) {
+  .sidebar .nav-item {
+    font-size: 11px;
+  }
+}
+@media (max-width: 420px) {
+  .sidebar .nav-item {
+    font-size: 10px;
+  }
+}
