@@ -56,6 +56,7 @@ export default function Home() {
     if (!paymentCanChange) return;
     const next = paid ? 'unpaid' : 'paid';
     setPayment(next);
+    setStage(next === 'paid' ? 'paid' : 'awaiting_payment');
     announce(next === 'paid'
       ? 'В демо-режиме платёж отмечен как полученный.'
       : 'В демо-режиме платёж отмечен как ожидающий.');
